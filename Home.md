@@ -1,3 +1,4 @@
+# Project Setup with PyCharm
 You can use any code editor that supports Python, but this article assumes that you'll be using the PyCharm community version.
 
 ## Steps
