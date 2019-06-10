@@ -76,12 +76,11 @@ This will take a few minutes.
 ![Terminal Command](https://user-images.githubusercontent.com/1064036/59186284-58202d80-8b27-11e9-88f0-756e0284a5a1.png)
 
 Once installation is complete, type in the command below:
-otree devserver
+`otree devserver`
 
 ![otree devserver](https://user-images.githubusercontent.com/1064036/59186304-5fdfd200-8b27-11e9-88b3-ca64f827ba42.png)
 
-Open up a browser and go to the URL specified in PyCharm's command line. 
-(http://localhost:8000)
+Open up a browser and go to the URL specified in PyCharm's command line (http://localhost:8000).
 
 ![Browser Window](https://user-images.githubusercontent.com/1064036/59186648-412e0b00-8b28-11e9-8dcd-0c90686328c6.png)
 
